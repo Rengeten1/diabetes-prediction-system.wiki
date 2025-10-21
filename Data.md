@@ -3,9 +3,6 @@ This is the diabetes prediction dataset among a demographic of patients, Electro
 
 The columns of the file insurance.csv are:
 
-['gender', 'age', 'hypertension', 'heart_disease', 'smoking_history','bmi', 'HbA1c_level', 'blood_glucose_level', 'diabetes']
-
-
 _gender_: Gender of the patient
 
 _age_: Age of the patient
