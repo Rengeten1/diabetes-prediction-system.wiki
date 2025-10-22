@@ -3,30 +3,27 @@ This is the diabetes prediction dataset among a demographic of patients, Electro
 
 The columns of the file insurance.csv are:
 
-_gender_: Gender of the patient
+gender: Gender of the patient
 
-_age_: Age of the patient
+age: Age of the patient
 
-_hypertension_: High blood pressure is a common condition that affects the body's arteries. It's also called hypertension. weather or not our patient has hypertension.
+hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertension. weather or not our patient has hypertension.
 
-_heart_disease_: Weather the patient has a heart disease or not.
+heart_disease: Weather the patient has a heart disease or not.
+smoking_history: Weather the patient smokes or smoked previously
 
-_smoking_history_: Weather the patient smokes or smoked previously
+bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
 
-_bmi_: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health
-risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
+HbA1c_level: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glycated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result.
 
-_HbA1c_level_: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glycated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result.
+blood_glucose_level: Blood glucose level, or blood sugar level, refers to the amount of glucose present in your blood, which is essential for providing energy to your body's cells.
 
-_blood_glucose_level_: Blood glucose level, or blood sugar level, refers to the amount of glucose present in your blood, which is essential for providing energy to your body's cells.
-
-_diabetes_: Weather or not the patient has diabetes
-
+diabetes: Weather or not the patient has diabetes
 These are probably used as feature variables.
 
-Task of the system: Predict if a patient is likely to get diabetes. 
+Task of the system: Predict if a patient is likely to get diabetes.
 
-For this, the _diabetes_ variable may be used. It will be the target variable
+For this, the diabetes variable may be used. It will be the target variable
 
 Pandas output for more details:
 
@@ -68,25 +65,21 @@ min         0.080000       0.00000       0.000000      10.010000       3.500000 
 max        80.000000       1.00000       1.000000      95.690000       9.000000           300.000000       1.000000
 ```
 ## Feature variables
-
 Description of the results of Pandas describe.
 
 ### Gender
-
-There are 58552 Female, 41430 Male and 18 Others. 
+There are 58552 Female, 41430 Male and 18 Others.
 
 ### Age
 The mean is about 42 years, with Standard deviation 22.52
 
 Youngest person is 0.08 years (about a month old)
 
-The oldest person is 80 years 
+The oldest person is 80 years
 
 We have no outliers in the values of age so far.
 
 Visual boxplot of age
-
-![boxplot_age](uploads/3ebae096f7de4017c84f3320df8ed395/boxplot_age.png)
 
 ### bmi
 The mean is around 31, with Standard deviation 1.2
@@ -94,6 +87,3 @@ The mean is around 31, with Standard deviation 1.2
 The lowest is 15.96
 
 The highest is 53.13
-
-
-
