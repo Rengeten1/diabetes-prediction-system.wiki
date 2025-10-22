@@ -78,11 +78,11 @@ Youngest person is 0.08 years (about a month old)
 
 The oldest person is 80 years
 
-We have no outliers in the values of age so far.
-
 Visual boxplot of age
 
 ![boxplot-age](uploads/72549d2ba8bd138fc368ac3e192b4fea/boxplot-age.png)
+
+We have no outliers in the values of age so far.
 
 ### Heart disease
 
@@ -90,7 +90,7 @@ Only 3942 patients with heart disease.
 
 and 96058 without heart disease.
 
-### bmi
+### BMI
 The mean is around 31, with Standard deviation 1.2
 
 The lowest is 15.96
@@ -105,7 +105,27 @@ We can notice outliers present in our data for BMI.
 
 ### HbA1c Level
 
+The mean is 5.53 with Standard deviation of 1.07
+
+The lowest is 3.5
+
+The highest is 9
+
+![histplot-HbA1c_level](uploads/0def79d3a99c7fa5ef847946affc75ec/histplot-HbA1c_level.png)
+
+We can notice outliers present in our data for HbA1c Level.
+
 ### Blood Glucose Level
+
+The mean is about 138 with Standard deviation of 40.71
+
+The lowest is 80
+
+The highest is 300
+
+![boxplot-blood_glucose_level](uploads/15929e632c0f01bebefcb5044c579f9a/boxplot-blood_glucose_level.png)
+
+We can notice outliers present in our data for blood glucose level.
 
 ### Diabetes
 
