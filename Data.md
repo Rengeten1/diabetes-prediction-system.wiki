@@ -81,9 +81,23 @@ We have no outliers in the values of age so far.
 
 Visual boxplot of age
 
+![boxplot-age](uploads/72549d2ba8bd138fc368ac3e192b4fea/boxplot-age.png)
+
+### Heart disease
+
+Only 3942 patients with heart disease.
+
+and 96058 without heart disease.
+
 ### bmi
 The mean is around 31, with Standard deviation 1.2
 
 The lowest is 15.96
 
 The highest is 53.13
+
+### HbA1c Level
+
+### Blood Glucose Level
+
+### Diabetes
