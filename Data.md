@@ -7,9 +7,10 @@ gender: Gender of the patient
 
 age: Age of the patient
 
-hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertension. weather or not our patient has hypertension.
+hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertensio. Weather or not our patient has hypertension.
 
 heart_disease: Weather the patient has a heart disease or not.
+
 smoking_history: Weather the patient smokes or smoked previously
 
 bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
@@ -96,8 +97,15 @@ The lowest is 15.96
 
 The highest is 53.13
 
+Visual boxplot of BMI
+
+![boxplot-bmi](uploads/5e33e6aec98280f847c51e530c66fa33/boxplot-bmi.png)
+
+We can notice outliers present in our data for BMI.
+
 ### HbA1c Level
 
 ### Blood Glucose Level
 
 ### Diabetes
+
