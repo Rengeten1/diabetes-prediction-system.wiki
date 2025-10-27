@@ -73,6 +73,10 @@ Further details about the features of the dataset.
 
 There are 58552 Female, 41430 Male and 18 Others.
 
+Visual histogram of gender
+
+![histplot-gender](uploads/ef63a01c16bfdb54d1b83fbe18c3d5db/histplot-gender.png)
+
 output of :
 ```python
 print('Value Counts')
@@ -101,7 +105,7 @@ The oldest person is 80 years
 
 Visual boxplot of age
 
-![boxplot-age](uploads/72549d2ba8bd138fc368ac3e192b4fea/boxplot-age.png)
+![boxplot-age](uploads/26392338cd27d9fa886e7f04d5d15c4a/boxplot-age.png)
 
 We have no outliers in the values of age so far.
 
@@ -127,13 +131,13 @@ The highest is 53.13
 
 Visual boxplot of BMI
 
-![boxplot-bmi](uploads/5e33e6aec98280f847c51e530c66fa33/boxplot-bmi.png)
+![boxplot-bmi](uploads/c95dbbb57c13e20d17de7ff298bac74b/boxplot-bmi.png)
 
 We can notice outliers present in our data for BMI.
 
 After removing the outliers.
 
-![boxplot-bmi-outlier](uploads/cc20e795cc1599fff8a74546bacd26d9/boxplot-bmi-outlier.png)
+![boxplot-bmi-outlier](uploads/6c1e262211459dbf6ca4c33ceff06b8a/boxplot-bmi-outlier.png)
 
 ### HbA1c Level
 
@@ -143,13 +147,13 @@ The lowest is 3.5
 
 The highest is 9
 
-![histplot-HbA1c_level](uploads/0def79d3a99c7fa5ef847946affc75ec/histplot-HbA1c_level.png)
+![histplot-HbA1c_level](uploads/6bfd8d65a7a0d18203673d7c13d69510/histplot-HbA1c_level.png)
 
 We can notice outliers present in our data for HbA1c Level.
 
 After removing the outliers.
 
-![boxplot-HbA1c_level-outlier](uploads/c4dbe04604418c5ef66a9ab792ac2b81/boxplot-HbA1c_level-outlier.png)
+![boxplot-HbA1c_level-outlier](uploads/54354bec72c5036670b93d411459ad60/boxplot-HbA1c_level-outlier.png)
 
 ### Blood Glucose Level
 
@@ -159,13 +163,13 @@ The lowest is 80
 
 The highest is 300
 
-![boxplot-blood_glucose_level](uploads/15929e632c0f01bebefcb5044c579f9a/boxplot-blood_glucose_level.png)
+![boxplot-blood_glucose_level](uploads/88fb7a18e824afe9725849741d59f118/boxplot-blood_glucose_level.png)
 
 We can notice outliers present in our data for blood glucose level.
 
 After removing the outliers.
 
-![boxplot-blood_glucose_level-outlier](uploads/5b4fbe91d4fa718d1d2349ae324f1a65/boxplot-blood_glucose_level-outlier.png)
+![boxplot-blood_glucose_level-outlier](uploads/44a031e7ebfd58f2ba47174f40e7f6dd/boxplot-blood_glucose_level-outlier.png)
 
 ### Diabetes
 
@@ -219,7 +223,7 @@ The features that included outliers in our dataset were:
 
 - blood_glucose_level
 
-The outliers can be remove the outliers using interquarentile method
+The outliers can be remove the outliers using interquartile method
 
 ```python 
 outliers = ['bmi', 'HbA1c_level', 'blood_glucose_level']
@@ -256,4 +260,63 @@ New Shape: (90387, 9)
 
 We removed 9613 rows of outliers.
 
-Our new (outlier removed) dataset contains 90387 rows instead of the previous 100000 rows.
+Our new (outliers removed) dataset contains 90387 rows instead of the previous 100000 rows.
+
+## Final Data
+
+After removing the outliers pandas output:
+
+```python 
+Original DataFrame head:
+   gender   age  hypertension  heart_disease smoking_history    bmi  \
+0  Female  80.0             0              1           never  25.19   
+1  Female  54.0             0              0         No Info  27.32   
+2    Male  28.0             0              0           never  27.32   
+3  Female  36.0             0              0         current  23.45   
+4    Male  76.0             1              1         current  20.14   
+
+   HbA1c_level  blood_glucose_level  diabetes  
+0          6.6                  140         0  
+1          6.6                   80         0  
+2          5.7                  158         0  
+3          5.0                  155         0  
+4          4.8                  155         0  
+DataFrame Info:
+<class 'pandas.core.frame.DataFrame'>
+Index: 90387 entries, 0 to 99999
+Data columns (total 9 columns):
+ #   Column               Non-Null Count  Dtype  
+---  ------               --------------  -----  
+ 0   gender               90387 non-null  object 
+ 1   age                  90387 non-null  float64
+ 2   hypertension         90387 non-null  int64  
+ 3   heart_disease        90387 non-null  int64  
+ 4   smoking_history      90387 non-null  object 
+ 5   bmi                  90387 non-null  float64
+ 6   HbA1c_level          90387 non-null  float64
+ 7   blood_glucose_level  90387 non-null  int64  
+ 8   diabetes             90387 non-null  int64  
+dtypes: float64(3), int64(4), object(2)
+memory usage: 6.9+ MB
+None
+DataFrame Description:
+                age  hypertension  heart_disease           bmi   HbA1c_level  \
+count  90387.000000  90387.000000   90387.000000  90387.000000  90387.000000   
+mean      41.407823      0.065651       0.035625     26.317686      5.456326   
+std       22.558809      0.247672       0.185353      4.878880      0.994868   
+min        0.080000      0.000000       0.000000     14.710000      3.500000   
+25%       23.000000      0.000000       0.000000     23.370000      4.800000   
+50%       42.000000      0.000000       0.000000     27.320000      5.800000   
+75%       59.000000      0.000000       0.000000     28.280000      6.200000   
+max       80.000000      1.000000       1.000000     38.500000      8.200000   
+
+       blood_glucose_level      diabetes  
+count         90387.000000  90387.000000  
+mean            134.572571      0.049731  
+std              35.197882      0.217389  
+min              80.000000      0.000000  
+25%             100.000000      0.000000  
+50%             140.000000      0.000000  
+75%             158.000000      0.000000  
+max             240.000000      1.000000
+```
