@@ -129,6 +129,10 @@ Visual boxplot of BMI
 
 We can notice outliers present in our data for BMI.
 
+After removing the outliers.
+
+![boxplot-bmi-outlier](uploads/cc20e795cc1599fff8a74546bacd26d9/boxplot-bmi-outlier.png)
+
 ### HbA1c Level
 
 The mean is 5.53 with Standard deviation of 1.07
@@ -141,6 +145,10 @@ The highest is 9
 
 We can notice outliers present in our data for HbA1c Level.
 
+After removing the outliers.
+
+![boxplot-HbA1c_level-outlier](uploads/c4dbe04604418c5ef66a9ab792ac2b81/boxplot-HbA1c_level-outlier.png)
+
 ### Blood Glucose Level
 
 The mean is about 138 with Standard deviation of 40.71
@@ -152,6 +160,10 @@ The highest is 300
 ![boxplot-blood_glucose_level](uploads/15929e632c0f01bebefcb5044c579f9a/boxplot-blood_glucose_level.png)
 
 We can notice outliers present in our data for blood glucose level.
+
+After removing the outliers.
+
+![boxplot-blood_glucose_level-outlier](uploads/5b4fbe91d4fa718d1d2349ae324f1a65/boxplot-blood_glucose_level-outlier.png)
 
 ### Diabetes
 
@@ -194,3 +206,50 @@ diabetes               0
 dtype: int64
 -------------------------
 ```
+
+## Removing Outliers
+
+The features that included outliers in our dataset were:
+
+- bmi
+
+- HbA1c_level
+
+- blood_glucose_level
+
+The outliers can be remove the outliers using interquarentile method
+
+```python 
+outliers = ['bmi', 'HbA1c_level', 'blood_glucose_level']
+
+data_outliers = data.copy() 
+
+Q1 = [data[n].quantile(0.25) for n in outliers]
+Q3 = [data[n].quantile(0.75) for n in outliers]
+
+print(f'Q1: {Q1}')
+print(f'Q3: {Q3}')
+
+IQR = [Q3[n] - Q1[n] for n in range(3)]
+lower_bound = [Q1[n] - 1.5 * IQR[n] for n in range(3)]
+upper_bound = [Q3[n] + 1.5 * IQR[n] for n in range(3)]
+
+
+for i, outlier_col in enumerate(outliers):
+    mask = (data_outliers[outlier_col] > lower_bound[i]) & (data_outliers[outlier_col] < upper_bound[i])
+    data_outliers = data_outliers[mask]
+    print(f'Removed outliers for {outliers[i]}')
+
+print(f'New Shape: {data_outliers.bmi.shape}')
+```
+Which outputs
+```python
+Q1: [np.float64(23.63), np.float64(4.8), np.float64(100.0)]
+Q3: [np.float64(29.58), np.float64(6.2), np.float64(159.0)]
+Removed outliers for bmi
+Removed outliers for HbA1c_level
+Removed outliers for blood_glucose_level
+New Shape: (90387,)
+```
+
+We removed 9613 rows of outliers.
