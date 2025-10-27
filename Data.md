@@ -66,9 +66,11 @@ min         0.080000       0.00000       0.000000      10.010000       3.500000 
 max        80.000000       1.00000       1.000000      95.690000       9.000000           300.000000       1.000000
 ```
 ## Feature variables
-Description of the results of Pandas describe.
+
+Further details about the features of the dataset.
 
 ### Gender
+
 There are 58552 Female, 41430 Male and 18 Others.
 
 output of :
@@ -240,7 +242,7 @@ for i, outlier_col in enumerate(outliers):
     data_outliers = data_outliers[mask]
     print(f'Removed outliers for {outliers[i]}')
 
-print(f'New Shape: {data_outliers.bmi.shape}')
+print(f'New Shape: {data_outliers.shape}')
 ```
 Which outputs
 ```python
@@ -249,7 +251,9 @@ Q3: [np.float64(29.58), np.float64(6.2), np.float64(159.0)]
 Removed outliers for bmi
 Removed outliers for HbA1c_level
 Removed outliers for blood_glucose_level
-New Shape: (90387,)
+New Shape: (90387, 9)
 ```
 
 We removed 9613 rows of outliers.
+
+Our new (outlier removed) dataset contains 90387 rows instead of the previous 100000 rows.
