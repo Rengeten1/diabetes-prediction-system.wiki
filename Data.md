@@ -3,23 +3,23 @@ This is the diabetes prediction dataset among a demographic of patients, Electro
 
 The columns of the file insurance.csv are:
 
-gender: Gender of the patient
+- gender: Gender of the patient
 
-age: Age of the patient
+- age: Age of the patient
 
-hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertensio. Weather or not our patient has hypertension.
+- hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertensio. Weather or not our patient has hypertension.
 
-heart_disease: Weather the patient has a heart disease or not.
+- heart_disease: Weather the patient has a heart disease or not.
 
-smoking_history: Weather the patient smokes or smoked previously
+- smoking_history: Weather the patient smokes or smoked previously
 
-bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
+- bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
 
-HbA1c_level: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glycated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result.
+- HbA1c_level: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glycated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result.
 
-blood_glucose_level: Blood glucose level, or blood sugar level, refers to the amount of glucose present in your blood, which is essential for providing energy to your body's cells.
+- blood_glucose_level: Blood glucose level, or blood sugar level, refers to the amount of glucose present in your blood, which is essential for providing energy to your body's cells.
 
-diabetes: Weather or not the patient has diabetes
+- diabetes: Weather or not the patient has diabetes
 These are probably used as feature variables.
 
 Task of the system: Predict if a patient is likely to get diabetes.
