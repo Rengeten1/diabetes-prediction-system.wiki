@@ -1,6 +1,6 @@
 # Introduction
 
-This is a Wiki For Assistance Systems (AIN) Diabetes Prediction app. It documents the essentials and development aspects of the project.
+This is a Wiki For Assistance Systems (AIN) Diabetes Prediction app. The app predicts the possibility of a patient having diabetes.
 
 # Content
 Following the development process for the app, this wiki contains the following pages.
