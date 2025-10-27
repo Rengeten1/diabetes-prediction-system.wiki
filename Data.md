@@ -71,6 +71,25 @@ Description of the results of Pandas describe.
 ### Gender
 There are 58552 Female, 41430 Male and 18 Others.
 
+output of :
+```python
+print('Value Counts')
+print('------------------------------')
+print(data.gender.value_counts())
+print('------------------------------')
+```
+
+```python
+Value Counts
+------------------------------
+gender
+Female    58552
+Male      41430
+Other        18
+Name: count, dtype: int64
+------------------------------
+```
+
 ### Age
 The mean is about 42 years, with Standard deviation 22.52
 
@@ -89,6 +108,13 @@ We have no outliers in the values of age so far.
 Only 3942 patients with heart disease.
 
 and 96058 without heart disease.
+
+```python
+heart_disease
+0    96058
+1     3942
+Name: count, dtype: int64
+```
 
 ### BMI
 The mean is around 31, with Standard deviation 1.2
@@ -129,3 +155,42 @@ We can notice outliers present in our data for blood glucose level.
 
 ### Diabetes
 
+There 8500 positives for diabetes.
+
+There are 91500 negatives for diabetes.
+
+Output of _value_counts()_:
+```python
+diabetes
+0    91500
+1     8500
+Name: count, dtype: int64
+```
+
+## Checking For Missing data
+
+Throughout the dataset there were no missing values.
+
+Using the command:
+```python
+print('Missing Data Values')
+print('-------------------------')
+print(data.isnull().sum())
+print('-------------------------')
+```
+
+```python
+Missing Data Values
+-------------------------
+gender                 0
+age                    0
+hypertension           0
+heart_disease          0
+smoking_history        0
+bmi                    0
+HbA1c_level            0
+blood_glucose_level    0
+diabetes               0
+dtype: int64
+-------------------------
+```
