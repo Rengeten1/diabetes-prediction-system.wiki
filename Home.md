@@ -1,6 +1,8 @@
 # Introduction
 
-This is a Wiki For Assistance Systems (AIN) Diabetes Prediction app. The app predicts the possibility of a patient having diabetes.
+This is a Wiki For Assistance Systems (AIN) Diabetes Prediction app. The app predicts the possibility of a patient having diabetes. 
+
+Further development and features of the apo are described here.
 
 # Content
 Following the development process for the app, this wiki contains the following pages.
