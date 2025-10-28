@@ -215,6 +215,10 @@ After removing the outliers.
 
 ![boxplot-blood_glucose_level-outlier](uploads/44a031e7ebfd58f2ba47174f40e7f6dd/boxplot-blood_glucose_level-outlier.png)
 
+## Target variable
+
+Here we look at the target variable which is diabetes. 
+
 ### Diabetes
 
 There 8500 positives for diabetes.
