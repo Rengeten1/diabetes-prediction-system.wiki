@@ -77,13 +77,15 @@ Visual histogram of gender
 
 ![histplot-gender](uploads/ef63a01c16bfdb54d1b83fbe18c3d5db/histplot-gender.png)
 
-output of :
+Counting the values:
+
 ```python
 print('Value Counts')
 print('------------------------------')
 print(data.gender.value_counts())
 print('------------------------------')
 ```
+The python output:
 
 ```python
 Value Counts
@@ -248,7 +250,8 @@ for i, outlier_col in enumerate(outliers):
 
 print(f'New Shape: {data_outliers.shape}')
 ```
-Which outputs
+The python output:
+
 ```python
 Q1: [np.float64(23.63), np.float64(4.8), np.float64(100.0)]
 Q3: [np.float64(29.58), np.float64(6.2), np.float64(159.0)]
