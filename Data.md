@@ -262,7 +262,7 @@ We removed 9613 rows of outliers.
 
 Our new (outliers removed) dataset contains 90387 rows instead of the previous 100000 rows.
 
-## Final Data
+## Cleaned Data
 
 After removing the outliers pandas output:
 
