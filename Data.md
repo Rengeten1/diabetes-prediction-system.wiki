@@ -9,7 +9,7 @@ The columns of the file insurance.csv are:
 
 - hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertension. Weather or not our patient has hypertension.
 
-- heart_disease: Weather the patient has a heart disease or not.
+- heart_disease: If the patient has a heart disease or not.
 
 - smoking_history: If the patient is smoking at the moment, ever smoked, is smoking, never smoked or with no info.
 
