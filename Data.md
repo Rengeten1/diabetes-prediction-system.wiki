@@ -179,8 +179,6 @@ Visual boxplot of BMI
 
 We can notice outliers present in our data for BMI.
 
-After removing the outliers.
-
 ### HbA1c Level
 
 The mean is 5.53 with Standard deviation of 1.07
