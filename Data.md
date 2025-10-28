@@ -151,6 +151,7 @@ There are 9352 who are former smokers.
 
 There are 35816 with no info about smoking history.
 
+Python output:
 ```python
 smoking_history
 No Info        35816
@@ -161,8 +162,9 @@ not current     6447
 ever            4004
 Name: count, dtype: int64
 ```
+Visual plot of the smoking history:
 
-![boxplot-smoking_history](uploads/725c86163af0675237a6e31361caa20e/boxplot-smoking_history.png)
+![histplot-smoking_history](uploads/78b711035f37de0c5ae239502afc0f81/histplot-smoking_history.png)
 
 ### BMI
 The mean is around 31, with Standard deviation 1.2
