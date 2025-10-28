@@ -7,7 +7,7 @@ The columns of the file insurance.csv are:
 
 - age: Age of the patient
 
-- hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertensio. Weather or not our patient has hypertension.
+- hypertension: High blood pressure is a common condition that affects the body's arteries. It's also called hypertension. Weather or not our patient has hypertension.
 
 - heart_disease: Weather the patient has a heart disease or not.
 
@@ -140,6 +140,29 @@ heart_disease
 1     3942
 Name: count, dtype: int64
 ```
+### Smoking History
+There are 4004 patient who ever smoked.
+
+There are 6447 non-current smokers.
+
+There are 35095 who never smoked.
+
+There are 9352 who are former smokers.
+
+There are 35816 with no info about smoking history.
+
+```python
+smoking_history
+No Info        35816
+never          35095
+former          9352
+current         9286
+not current     6447
+ever            4004
+Name: count, dtype: int64
+```
+
+![boxplot-smoking_history](uploads/725c86163af0675237a6e31361caa20e/boxplot-smoking_history.png)
 
 ### BMI
 The mean is around 31, with Standard deviation 1.2
