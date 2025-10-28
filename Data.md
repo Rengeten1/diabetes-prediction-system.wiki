@@ -11,7 +11,7 @@ The columns of the file insurance.csv are:
 
 - heart_disease: Weather the patient has a heart disease or not.
 
-- smoking_history: Weather the patient smokes or smoked previously
+- smoking_history: If the patient is smoking at the moment, ever smoked, is smoking, never smoked or with no info.
 
 - bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
 
@@ -111,11 +111,28 @@ Visual boxplot of age
 
 We have no outliers in the values of age so far.
 
+### Hypertension
+
+There are 92515 people without hypertension.
+
+There are 7485 people with hypertension.
+
+Pandas _value_counts_ output:
+
+```python
+hypertension
+0    92515
+1     7485
+Name: count, dtype: int64
+```
+
 ### Heart disease
 
 Only 3942 patients with heart disease.
 
 and 96058 without heart disease.
+
+Pandas _value_counts_ output:
 
 ```python
 heart_disease
