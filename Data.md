@@ -75,7 +75,7 @@ There are 58552 Female, 41430 Male and 18 Others.
 
 Visual histogram of gender
 
-![histplot-gender](uploads/ef63a01c16bfdb54d1b83fbe18c3d5db/histplot-gender.png)
+![histplot-gender](uploads/a3a7d6ee9b03cd0b93c39e82e888b158/histplot-gender.png)
 
 Counting the values:
 
@@ -107,7 +107,7 @@ The oldest person is 80 years
 
 Visual boxplot of age
 
-![boxplot-age](uploads/26392338cd27d9fa886e7f04d5d15c4a/boxplot-age.png)
+![boxplot-age](uploads/3d3b900334dfeb87fe6c9aefbcb40f93/boxplot-age.png)
 
 We have no outliers in the values of age so far.
 
@@ -164,7 +164,7 @@ Name: count, dtype: int64
 ```
 Visual plot of the smoking history:
 
-![histplot-smoking_history](uploads/78b711035f37de0c5ae239502afc0f81/histplot-smoking_history.png)
+![histplot-smoking_history](uploads/493295ad79375b5b044f0aeb527b114b/histplot-smoking_history.png)
 
 ### BMI
 The mean is around 31, with Standard deviation 1.2
@@ -175,7 +175,7 @@ The highest is 53.13
 
 Visual boxplot of BMI
 
-![boxplot-bmi](uploads/c95dbbb57c13e20d17de7ff298bac74b/boxplot-bmi.png)
+![boxplot-bmi](uploads/8d6519ab8d25da3b2f467153afe1f762/boxplot-bmi.png)
 
 We can notice outliers present in our data for BMI.
 
@@ -187,13 +187,9 @@ The lowest is 3.5
 
 The highest is 9
 
-![histplot-HbA1c_level](uploads/6bfd8d65a7a0d18203673d7c13d69510/histplot-HbA1c_level.png)
+![histplot-HbA1c_level](uploads/33ef08e745a933c63e9224719d8e8f9d/histplot-HbA1c_level.png)
 
 We can notice outliers present in our data for HbA1c Level.
-
-After removing the outliers.
-
-![boxplot-HbA1c_level-outlier](uploads/54354bec72c5036670b93d411459ad60/boxplot-HbA1c_level-outlier.png)
 
 ### Blood Glucose Level
 
@@ -203,13 +199,9 @@ The lowest is 80
 
 The highest is 300
 
-![boxplot-blood_glucose_level](uploads/88fb7a18e824afe9725849741d59f118/boxplot-blood_glucose_level.png)
+![boxplot-blood_glucose_level](uploads/ab16a5358ac6765bbe32390af3b7b6a9/boxplot-blood_glucose_level.png)
 
 We can notice outliers present in our data for blood glucose level.
-
-After removing the outliers.
-
-![boxplot-blood_glucose_level-outlier](uploads/44a031e7ebfd58f2ba47174f40e7f6dd/boxplot-blood_glucose_level-outlier.png)
 
 ## Target variable
 
