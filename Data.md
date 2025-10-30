@@ -177,7 +177,7 @@ Visual boxplot of BMI
 
 ![boxplot-bmi](uploads/8d6519ab8d25da3b2f467153afe1f762/boxplot-bmi.png)
 
-We can notice outliers present in our data for BMI.
+We can notice outliers present in our data for BMI. We treat the outliers in [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers).
 
 ### HbA1c Level
 
@@ -189,7 +189,8 @@ The highest is 9
 
 ![histplot-HbA1c_level](uploads/33ef08e745a933c63e9224719d8e8f9d/histplot-HbA1c_level.png)
 
-We can notice outliers present in our data for HbA1c Level.
+We can notice outliers present in our data for HbA1c Level. We treat the outliers in [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers).
+
 
 ### Blood Glucose Level
 
@@ -201,7 +202,7 @@ The highest is 300
 
 ![boxplot-blood_glucose_level](uploads/ab16a5358ac6765bbe32390af3b7b6a9/boxplot-blood_glucose_level.png)
 
-We can notice outliers present in our data for blood glucose level.
+We can notice outliers present in our data for blood glucose level. We treat the outliers in [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers).
 
 ## Target variable
 
