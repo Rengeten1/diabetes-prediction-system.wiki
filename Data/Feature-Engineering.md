@@ -13,9 +13,30 @@ In the dataset there are two categorical features:
 In smoking history we have 6 different categories, to avoid many new columns (“curse of dimensionality”),
 we use label encoding.
 
+The 6 categories are changed given the following values:
+
+| Categorical values | Encoded value |
+| ------ | ------ |
+|  'never'      |     4   |
+|   'No info'     |    0    |
+|    'current'    |     1   |
+|    'former'    |     3   |
+|    'ever'    |     2   |
+|   'not current'     |     5   |
+
 ### Gender 
 
 In gender we have 3 different categories and hence we use One Hot Encoder. To avoid misleading the models due to implying arbitrary order/rank.
+
+There are three new columns generated, which are:
+
+| gender_Female| gender_Male| gender_Other |
+| ------ | ------ | ------ |
+|     0   |   0    |   1    |
+
+only 1 column give 1 between the three gender columns.
+
+They give binary output (1 or 0) based on if the row has that category in the base database column.
 
 ## Result
 
