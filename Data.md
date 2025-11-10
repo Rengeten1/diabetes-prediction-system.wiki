@@ -15,7 +15,7 @@ The columns of the file insurance.csv are:
 
 - bmi: Body Mass Index, measure of beneficiaries height and weight to estimate body fat and assess health risks. To categorize individuals into weight groups such as underweight, normal weight and overweight
 
-- HbA1c_level: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glycated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result.
+- HbA1c_level: The HbA1c blood test measures how much blood glucose (sugar) is attached to your hemoglobin. A1C stands for glaciated hemoglobin, a crucial marker in diabetes management. The higher the sugar levels are in your bloodstream, the more red blood cells are covered with sugar molecules. The HbA1c test measures the percentage of the hemoglobin in your red blood cells covered in sugar. So the higher your average blood sugar level for the past three months, the higher the number of “sugary” red blood cells, and the higher your hemoglobin A1c test result. borderline diabetic is characterized as 7-8, where the blood sugar level is higher then normal but not yet enough to be diagnosed as type 2 diabetes. 
 
 - blood_glucose_level: Blood glucose level, or blood sugar level, refers to the amount of glucose present in your blood, which is essential for providing energy to your body's cells.
 
