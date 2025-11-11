@@ -7,3 +7,6 @@ Further development and features of the app are described here.
 # Content
 Following the development process for the app, this wiki contains the following pages.
 - [Data](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data)
+   - [Feature Engineering](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Feature-Engineering)
+   - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
+- [Model](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Model)
