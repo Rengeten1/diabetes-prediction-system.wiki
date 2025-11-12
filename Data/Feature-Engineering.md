@@ -8,6 +8,14 @@ In the dataset there are two categorical features:
 - smoking_history
 - gender 
 
+There are three ways to proceed with these categorical features:
+
+- Drop the features, easiest way to deal with categorical data (Can lead to high information loss)
+
+- Label Encoding, replace each categorical value with a number
+
+- One Hot Encoding, replace the original feature with each category as a feature
+
 ### Smoking history
 
 In smoking history we have 6 different categories, to avoid many new columns (“curse of dimensionality”),
