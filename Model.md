@@ -30,8 +30,6 @@ Testing the models on the data it is found:
 
 ![lineplot-mae](uploads/68c297acca274f7a3faf8cdebeed54de/lineplot-mae.png)
 
-The classification model with least Mean Absolute Error is **RandomForestClassifier** model.
-
-The Regression model with the least Mean Absolute Error is **DecisionTreeRegressor** model.
+The classification model with least Mean Absolute Error is **RandomForestClassifier** model and the Regression model with the least Mean Absolute Error is **DecisionTreeRegressor** model. On the other hand worst performing model was the **LinearRegression** model.
 
 The model was trained on the data from the dataset in [Feature Engineering](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Feature-Engineering). Which was the full dataset feature engineered to run on the machine learning model.
