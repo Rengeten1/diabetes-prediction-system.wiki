@@ -24,6 +24,8 @@ The models that were tested on the our data are:
 
    - [RandomForestRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html)
 
+### Test results
+
 Testing the models on the data it is found:
 
 ![lineplot-mae](uploads/68c297acca274f7a3faf8cdebeed54de/lineplot-mae.png)
