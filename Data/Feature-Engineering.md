@@ -100,7 +100,7 @@ min         0.000000       0.000000       0.000000
 max         1.000000       1.000000       1.000000
 ```
 
-Output of pandas describe:
+Output of pandas info:
 
 ```python
 <bound method DataFrame.info of         age  hypertension  heart_disease  smoking_history    bmi  HbA1c_level  \
