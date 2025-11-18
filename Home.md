@@ -11,7 +11,7 @@ Following the development process for the app, this wiki contains the following 
    - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
 
 
-- [Data Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Feature-Engineering)
+- [Data Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation)
 
 - [Data Storage](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Data-Storage)
 
