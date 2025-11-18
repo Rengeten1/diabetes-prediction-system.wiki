@@ -12,4 +12,6 @@ Following the development process for the app, this wiki contains the following 
 
    - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
 
-- [Model](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Model)
+- [Machine Learning Models](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Model)
+
+- [Chatbot Development](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Chatbot-Development)
