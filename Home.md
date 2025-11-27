@@ -13,7 +13,7 @@ Following the development process for the app, this wiki contains the following 
 
 - [Data Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation)
 
-- [Data Storage](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Data-Storage)
+- [Data Storage](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data-Storage)
 
 - [Machine Learning Models](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Model)
 
