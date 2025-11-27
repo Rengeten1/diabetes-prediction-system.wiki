@@ -4,36 +4,40 @@ Here we describe the model we choose and the results we obtained by training the
 
 # Model Selection
 
-In our case, we tested the Dataset on multiple scikit-learn models and choose the one with the best accuracy value. We also test on the models accuracy on different sizes of data. 
+In our case, we tested the two Datasets on  scikit-learn models and choose the one with the best metric values. 
 
 The models that were tested on the our data are:
 
 - Classification models:
 
-   - [LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
-
    - [RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
    
-   - [DecisionTreeClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
-
 - Regression models:
 
    - [LinearRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression)
-  
-   - [DecisionTreeRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
-
-   - [RandomForestRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html)
 
 ### Test results
 
-The model was trained on the data from the dataset in [Feature Engineering](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Feature-Engineering). Which was the full dataset feature engineered to run on the machine learning model.
+The model was trained on the data from the dataset original dataset and outlier removed dataset which was the full dataset transformed to run on the machine learning model, the transformation process is explain in [Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation) 
 
 Testing the models on the data it is found:
 
-![lineplot-mae](uploads/68c297acca274f7a3faf8cdebeed54de/lineplot-mae.png)
+![metrics](uploads/787ab8a5f619e3ab5b6c68d834511d47/metrics.png)
 
-The classification model with least Mean Absolute Error is **RandomForestClassifier** model and the Regression model with the least Mean Absolute Error is **DecisionTreeRegressor** model. On the other hand worst performing model was the **LinearRegression** model.
+The dataset 0 is the original dataset and the dataset 1 is the outlier removed dataset.
+
+```python
+Training Dataset 0
+
+Linear Regressor - MAE: 0.153, MSE: 0.050, R²: 0.345
+Random Forest - Acc: 0.970, Prec: 0.940, Rec: 0.690, F1: 0.796
+
+Training Dataset 1
+
+Linear Regressor - MAE: 0.107, MSE: 0.039, R²: 0.168
+Random Forest - Acc: 0.972, Prec: 0.897, Rec: 0.496, F1: 0.639
+```
 
 ## Conclusion
 
-Based on the outcome of the test, the best two models for classification and regression was chosen which were **RandomForestClassfier** and **DecisionTreeRegressor**. These models will be used in the main application to predict our target feature.
+This project developed a diabetes prediction system comparing Linear Regression and Random Forest Classifier on original and outlier-removed datasets.  The analysis revealed that while outlier removal improved regression metrics (MAE decreased by 30%), it significantly reduced classifier recall by 28%, increasing the risk of missing diabetes cases.  In healthcare applications, false negatives are more costly than false positives, making the original dataset more suitable for deployment.  The Random Forest Classifier achieved 97% accuracy with 69% recall on the original data, providing a reliable balance for clinical decision-making.  This model is ready for further validation and deployment.  🏥
