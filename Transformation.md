@@ -131,3 +131,5 @@ Output of pandas describe:
 
 [100000 rows x 11 columns]>
 ```
+
+Both the Original data and [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers) Removed data are transformed in the same manner.
