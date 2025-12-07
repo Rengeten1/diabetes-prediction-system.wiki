@@ -32,6 +32,60 @@ Context: He struggles to understand how his diet affects his condition. He uses 
 
 Need: Monitoring symptoms to predict and prevent diabetes.
 
-## Use case
+### Use Cases:
 
-## Right-fit
+Before a user decides to fill out a complex medical form, they often have doubts like "Is this necessary?" or "Do my symptoms matter?".
+
+The goal is that the Voice Assistant allows users to verbally ask about their specific anxieties (Sugar, Age, Fatigue) to validate whether they should proceed to the full prediction model. The user can also ask about dataset the model was trained on.
+
+Flow: User asks a question -> Bot clarifies the risk factor -> Bot encourages taking the full test.
+
+### Right-Fit Questions
+
+**Right-fit questions** are the specific queries we anticipate our User Personas will ask. The system has been trained to recognize these specific topics.
+
+For Sarah (The Worried Millennial):
+
+- "Does eating sugar directly cause diabetes?" (Topic: sugar_risk)
+
+- "My father has diabetes, is it genetic?" (Topic: genetics)
+
+- "I feel tired all the time, is that a sign?" (Topic: symptoms)
+
+For Robert (The Retiree):
+
+- "Does my age make me more likely to get sick?" (Topic: age_risk)
+
+- "What kind of food should I be eating?" (Topic: diet)
+
+- "Is it too late to prevent it?" (Topic: prevention)
+
+In general cases about the dataset:
+
+- "how big is the dataset" (Topic: overview)
+
+- "how many records" (Topic: overview)
+
+- "what is the average age" (Topic: age)
+
+- "how old are the patients" (Topic: age)
+
+- "how many people have diabetes" (Topic: diabetes_count)
+
+- "percentage of sick people" (Topic: diabetes_count)
+
+- "tell me about bmi" (Topic: bmi)
+
+- "average weight" (Topic: bmi)
+
+- "average glucose" (Topic: glucose)
+
+- "blood sugar levels" (Topic: glucose)
+
+- "high blood pressure" (Topic: hypertension)
+
+- "heart disease stats" (Topic: heart_disease)
+
+- "hemoglobin level" (Topic: hba1c)
+
+- "smoking history" (Topic: smoking)
