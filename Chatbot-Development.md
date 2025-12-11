@@ -34,9 +34,34 @@ Need: Monitoring symptoms to predict and prevent diabetes.
 
 ### Use Cases:
 
-Before a user decides to fill out a complex medical form, they often have doubts like "Is this necessary?" or "Do my symptoms matter?".
+![UML](uploads/9e34c21f564005c6d76917a39db69b25/UML.png)
 
-The goal is that the Voice Assistant allows users to verbally ask about their specific anxieties (Sugar, Age, Fatigue) to validate whether they should proceed to the full prediction model. The user can also ask about dataset the model was trained on.
+**Application**
+
+- Calculate Diabetes Risk Score 
+  
+  The user is ready to get tested. They go to the main calculator and enter their details: Glucose level, BMI, Age, and Blood Pressure. They hit "Calculate," and the system uses machine learning to give them a risk percentage.
+
+- Find out BMI 
+
+  The user can also get their BMI value using the sidebar, which auto fills into the prediction form also. 
+
+- Risk Factor Isolation
+  
+  The user wants to understand why their score is high. The user can ask the bot questions to know reason of the prediction.
+
+- Comparative Benchmarking
+
+  Users often lack context for their medical numbers. They know their number, but not where they stand compared to the population. This use case utilizes the "Dataset Information" knowledge base to compare the user's specific inputs against the training data averages, providing immediate context.
+
+**Voice Assistant**
+
+- Voice-Assisted Pre-screening 
+
+  Before a user decides to fill out a complex medical form, they often have doubts like "Is this necessary?" or "Do my symptoms matter?".
+
+  The goal is that the Voice Assistant allows users to verbally ask about their specific anxieties (Sugar, Age, Fatigue) to validate whether they should proceed to the full prediction model. The user can also ask about dataset the model was trained on.
+
 
 Flow: User asks a question -> Bot clarifies the risk factor -> Bot encourages taking the full test.
 
