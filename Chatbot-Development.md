@@ -42,50 +42,146 @@ Flow: User asks a question -> Bot clarifies the risk factor -> Bot encourages ta
 
 ### Right-Fit Questions
 
-**Right-fit questions** are the specific queries we anticipate our User Personas will ask. The system has been trained to recognize these specific topics.
+This section maps the specific questions we trained the model to understand (from the training_data list) to the answers the bot gives (from the knowledge_base).
 
-For Sarah (The Worried Millennial):
+#### General Interactions
 
-- "Does eating sugar directly cause diabetes?" (Topic: sugar_risk)
+Basic conversation flow to establish who the bot is.
 
-- "My father has diabetes, is it genetic?" (Topic: genetics)
+Topic: Greeting
 
-- "I feel tired all the time, is that a sign?" (Topic: symptoms)
+    Questions: "hello", "hi", "good morning", "hey"
 
-For Robert (The Retiree):
+    Bot Answer:
 
-- "Does my age make me more likely to get sick?" (Topic: age_risk)
+        "Hello. I am ready to help you assess your health risks. You can ask me about the data or your specific symptoms."
 
-- "What kind of food should I be eating?" (Topic: diet)
+Topic: Identity
 
-- "Is it too late to prevent it?" (Topic: prevention)
+    Questions: "who are you", "what are you", "what is your name", "are you a doctor"
 
-In general cases about the dataset:
+    Bot Answer:
 
-- "how big is the dataset" (Topic: overview)
+        "I am the Interactive Risk Screener. My role is to act as a diagnostic interviewer to help you calculate your probabilistic risk for Diabetes."
 
-- "how many records" (Topic: overview)
+Topic: Capability
 
-- "what is the average age" (Topic: age)
+    Questions: "what can you do", "how do you work", "what questions can i ask", "help me"
 
-- "how old are the patients" (Topic: age)
+    Bot Answer:
 
-- "how many people have diabetes" (Topic: diabetes_count)
+        "I can verify facts about the medical dataset I was trained on, or answer specific concerns about risk factors like age, sugar intake, and genetics."
 
-- "percentage of sick people" (Topic: diabetes_count)
+#### Dataset Information
 
-- "tell me about bmi" (Topic: bmi)
+Users verifying the data source before trusting the diagnosis.
 
-- "average weight" (Topic: bmi)
+Topic: Overview
 
-- "average glucose" (Topic: glucose)
+    Questions: "how big is the dataset", "how many records"
 
-- "blood sugar levels" (Topic: glucose)
+    Bot Answer:
 
-- "high blood pressure" (Topic: hypertension)
+        "I found 90,387 patient records in this dataset."
 
-- "heart disease stats" (Topic: heart_disease)
+Topic: Age Stats
 
-- "hemoglobin level" (Topic: hba1c)
+    Questions: "what is the average age", "how old are the patients"
 
-- "smoking history" (Topic: smoking)
+    Bot Answer:
+
+        "The average age of patients is 41.4 years old."
+
+Topic: Diabetes Count
+
+    Questions: "how many people have diabetes", "percentage of sick people"
+
+    Bot Answer:
+
+        "About 5% of the people in this list have diabetes."
+
+Topic: BMI
+
+    Questions: "tell me about bmi", "average weight"
+
+    Bot Answer:
+
+        "The average BMI is 26.3. This is considered slightly overweight."
+
+Topic: Clinical Stats (Glucose, Heart, etc.)
+
+    Questions: "average glucose", "blood sugar levels"
+
+        "The average blood glucose level is 134.6."
+
+    Questions: "high blood pressure"
+
+        "About 6.6% of the patients have hypertension."
+
+    Questions: "heart disease stats"
+
+        "About 3.6% of the patients have heart disease."
+
+    Questions: "hemoglobin level"
+
+        "The average HbA1c level is 5.46."
+
+    Questions: "smoking history"
+
+        "The dataset records smoking history, categories include 'never', 'current', and 'No Info'."
+
+#### Sarah's Questions (The Worried Millennial)
+
+Focuses on anxiety about lifestyle and family history.
+
+Topic: Sugar Risk
+
+    Questions: "does eating sugar directly cause diabetes", "does sugar cause diabetes", "i eat too much sugar"
+
+    Bot Answer:
+
+        "High sugar intake can lead to weight gain, which is a major risk factor. However, Type 2 diabetes is complex and not caused by sugar alone."
+
+Topic: Genetics
+
+    Questions: "my father has diabetes is it genetic", "is it genetic", "my family has diabetes"
+
+    Bot Answer:
+
+        "Family history is a strong predictor. If your parents have diabetes, your risk is higher, but lifestyle changes can still protect you."
+
+Topic: Symptoms
+
+    Questions: "i feel tired all the time is that a sign", "i feel tired all the time", "what are the symptoms"
+
+    Bot Answer:
+
+        "Common symptoms include excessive thirst, frequent urination, and feeling very tired. If you feel this way, please see a doctor."
+
+#### Robert's Questions (The Retiree)
+
+Focuses on age, practical diet advice, and prevention.
+
+Topic: Age Risk
+
+    Questions: "does my age make me more likely to get sick", "am i too old", "does age matter"
+
+    Bot Answer:
+
+        "Risk increases as you get older, especially after age 45. However, maintaining a healthy weight helps at any age."
+
+Topic: Diet
+
+    Questions: "what kind of food should i be eating", "what should i eat"
+
+    Bot Answer:
+
+        "A balanced diet rich in fiber, vegetables, and whole grains is recommended. Avoid processed foods and sugary drinks."
+
+Topic: Prevention
+
+    Questions: "is it too late to prevent it", "can i prevent it"
+
+    Bot Answer:
+
+        "Yes! Studies show that modest weight loss and regular physical activity can prevent or delay Type 2 diabetes."
