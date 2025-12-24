@@ -22,4 +22,4 @@ The models are stored in [model_file](https://mygit.th-deg.de/rk17196/ai-assista
 
 - **[Random Forrest Classifier](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/blob/main/model_file/randomforestclassifier.joblib)**
 
-
+- **[Voice assistant](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/blob/main/model_file/model_file/voice_assistant_model.joblib)**
