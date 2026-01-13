@@ -4,19 +4,41 @@ Here we describe the model we choose and the results we obtained by training the
 
 # Model Selection
 
-In our case, we tested the two Datasets on  scikit-learn models and choose the one with the best metric values. 
+The task is a binary classification problem, where the target variable diabetes indicates the presence (1) or absence (0) of diabetes.
 
-The models that were tested on the our data are:
-
-- Classification models:
+Two machine learning models from scikit-learn were evaluated:
 
    - [RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
-   
-- Regression models:
-
+  
    - [LinearRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression)
 
-### Test results
+# Evaluation Metrics
+
+Due to the two models being fundamentally different we used different sets of metrics for the models.
+
+Linear Regression was evaluated using regression metrics:
+
+- Mean Absolute Error (MAE)
+
+- Mean Squared Error (MSE)
+
+- Coefficient of Determination (R²)
+
+These metrics assess how well the model approximates the target variable in a continuous space and serve only as a baseline performance reference.
+
+Random Forest Classifier was evaluated using classification metrics:
+
+- Accuracy
+
+- Precision
+
+- Recall
+
+- F1-score
+
+The dataset is highly imbalanced, with diabetes cases representing a small fraction of the population. Consequently, accuracy alone is insufficient. Greater emphasis was placed on recall, as false negatives (undiagnosed diabetes cases) pose a higher risk in healthcare contexts.
+
+# Test results
 
 The model was trained on the data from the dataset original dataset and outlier removed dataset which was the full dataset transformed to run on the machine learning model, the transformation process is explain in [Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation) 
 
@@ -38,13 +60,13 @@ Linear Regressor - MAE: 0.107, MSE: 0.039, R²: 0.168
 Random Forest - Acc: 0.972, Prec: 0.897, Rec: 0.496, F1: 0.639
 ```
 
-## Discussion
+# Discussion
 
 Outlier removal dataset led to improved regression metrics, with a notable reduction in MAE. However, for the Random Forest Classifier, outlier removal significantly reduced recall, indicating a higher number of false negatives. This trade-off is particularly problematic in medical screening scenarios, where failing to identify patients with diabetes carries substantial risk.
 
 Although accuracy slightly increased after outlier removal, the decline in recall and F1-score suggests that the classifier became less effective at detecting true diabetes cases.
 
-## Conclusion
+# Conclusion
 
 This study compared Linear Regression and Random Forest Classifier models for diabetes prediction using both original and outlier-removed datasets. While outlier removal improved regression performance, it adversely affected classification recall. Given the clinical importance of minimizing false negatives, the Random Forest Classifier trained on the original dataset provides the most appropriate balance between performance and patient safety.
 
