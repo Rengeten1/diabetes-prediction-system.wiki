@@ -38,6 +38,14 @@ Linear Regressor - MAE: 0.107, MSE: 0.039, R²: 0.168
 Random Forest - Acc: 0.972, Prec: 0.897, Rec: 0.496, F1: 0.639
 ```
 
+## Discussion
+
+Outlier removal dataset led to improved regression metrics, with a notable reduction in MAE. However, for the Random Forest Classifier, outlier removal significantly reduced recall, indicating a higher number of false negatives. This trade-off is particularly problematic in medical screening scenarios, where failing to identify patients with diabetes carries substantial risk.
+
+Although accuracy slightly increased after outlier removal, the decline in recall and F1-score suggests that the classifier became less effective at detecting true diabetes cases.
+
 ## Conclusion
 
-This project developed a diabetes prediction system comparing Linear Regression and Random Forest Classifier on original and outlier-removed datasets.  The analysis revealed that while outlier removal improved regression metrics (MAE decreased by 30%), it significantly reduced classifier recall by 28%, increasing the risk of missing diabetes cases.  In healthcare applications, false negatives are more costly than false positives, making the original dataset more suitable for deployment.  The Random Forest Classifier achieved 97% accuracy with 69% recall on the original data, providing a reliable balance for clinical decision-making.  This model is ready for further validation and deployment.  🏥
+This study compared Linear Regression and Random Forest Classifier models for diabetes prediction using both original and outlier-removed datasets. While outlier removal improved regression performance, it adversely affected classification recall. Given the clinical importance of minimizing false negatives, the Random Forest Classifier trained on the original dataset provides the most appropriate balance between performance and patient safety.
+
+With an accuracy of 97% and a recall of 69% on the original dataset, the model demonstrates strong predictive capability and is suitable for further validation and potential deployment in a healthcare decision-support setting.
