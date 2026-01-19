@@ -9,6 +9,8 @@ Following the development process for the app, this wiki contains the following 
 - [Data Preprocessing](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data)
 
    - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
+   
+   - [Fake Data](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Fake-Data)
 
 
 - [Data Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation)
