@@ -79,46 +79,110 @@ def generate_fake_patient():
         'diabetes': random.choices([0, 1], weights=[91.5, 8.5])[0]
     }
 
-# Generate 20 fake patients
-fake_patients = [generate_fake_patient() for _ in range(20)]
+# Generate 20000 fake patients
+fake_patients = [generate_fake_patient() for _ in range(20000)]
 
 # Create DataFrame
 fake_df = pd.DataFrame(fake_patients)
 
 # Save to CSV
 fake_df.to_csv('diabetes_patients_fake.csv', index=False)
-
-print("Generated 20 fake patient records:")
-print(fake_df)
 ```
 
-The output of the above code:
+Head and Describe output of the fake data:
+```
+gender   age  hypertension  heart_disease smoking_history    bmi  \
+0    Male  53.1             0              0         No Info  26.40   
+1    Male  36.6             0              0           never  25.77   
+2  Female  31.3             0              0         No Info  30.92   
+3  Female  47.3             0              0         current  14.62   
+4    Male  19.1             0              0         No Info  29.41   
+
+   HbA1c_level  blood_glucose_level  diabetes  
+0          6.2                  199         0  
+1          7.2                  169         0  
+2          5.0                  119         0  
+3          3.7                  115         0  
+4          4.6                   80         1  
+                age  hypertension  heart_disease           bmi   HbA1c_level  \
+count  20000.000000  20000.000000   20000.000000  20000.000000  20000.000000   
+mean      41.942775      0.075950       0.040900     27.296761      5.544425   
+std       20.943866      0.264925       0.198064      6.585971      1.052124   
+min        0.100000      0.000000       0.000000     10.010000      3.500000   
+25%       26.900000      0.000000       0.000000     22.780000      4.800000   
+50%       42.300000      0.000000       0.000000     27.300000      5.500000   
+75%       57.200000      0.000000       0.000000     31.792500      6.300000   
+max       80.000000      1.000000       1.000000     52.900000      9.000000   
+
+       blood_glucose_level     diabetes  
+count         20000.000000  20000.00000  
+mean            138.903300      0.08875  
+std              38.003872      0.28439  
+min              80.000000      0.00000  
+25%             110.000000      0.00000  
+50%             138.000000      0.00000  
+75%             165.000000      0.00000  
+max             300.000000      1.00000
 
 ```
-Generated 20 fake patient records:
-    gender   age  hypertension  ...  HbA1c_level blood_glucose_level  diabetes
-0     Male  53.1             0  ...          6.2                 199         0
-1     Male  36.6             0  ...          7.2                 169         0
-2   Female  31.3             0  ...          5.0                 119         0
-3   Female  47.3             0  ...          3.7                 115         0
-4     Male  19.1             0  ...          4.6                  80         1
-5   Female  74.9             0  ...          5.6                  80         0
-6     Male  29.7             0  ...          4.3                 153         0
-7   Female  28.4             0  ...          4.9                 213         0
-8     Male  41.6             0  ...          6.4                  88         0
-9   Female  46.6             0  ...          4.1                 146         0
-10  Female  58.5             0  ...          5.4                 125         0
-11    Male   8.6             0  ...          5.0                 181         0
-12    Male  49.6             0  ...          5.9                 122         0
-13    Male  26.7             0  ...          6.6                 175         0
-14  Female  23.0             1  ...          5.9                 177         0
-15  Female  31.1             0  ...          4.3                  89         0
-16  Female  60.2             0  ...          5.5                 178         0
-17  Female  50.0             1  ...          5.9                 200         0
-18  Female  41.1             0  ...          3.5                 171         0
-19  Female  43.9             1  ...          5.6                  80         0
+After generating the fake dataset we transformed it using the methods mentioned in the [Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation) wiki page the same way we did for the other datasets. 
 
-[20 rows x 9 columns]
+Then we concatenate the original data with the fake data in the following way:
+
+```
+df_augmented = pd.concat([df_original_transformed, df_fake_transformed])
+
+```
+
+we output the dataset description.
+
+```
+Head output:
+     age  hypertension  heart_disease  smoking_history    bmi  HbA1c_level  \
+0  80.0             0              1                4  25.19          6.6   
+1  54.0             0              0                0  27.32          6.6   
+2  28.0             0              0                4  27.32          5.7   
+3  36.0             0              0                1  23.45          5.0   
+4  76.0             1              1                1  20.14          4.8   
+
+   blood_glucose_level  diabetes  gender_Female  gender_Male  gender_Other  
+0                  140         0              1            0             0  
+1                   80         0              1            0             0  
+2                  158         0              0            1             0  
+3                  155         0              1            0             0  
+4                  155         0              0            1             0  
+-------------------------------------------
+Shape of Dataset:
+ (120000, 11)
+-------------------------------------------
+Describe output:
+ <bound method NDFrame.describe of         age  hypertension  heart_disease  smoking_history    bmi  HbA1c_level  \
+0      80.0             0              1                4  25.19          6.6   
+1      54.0             0              0                0  27.32          6.6   
+2      28.0             0              0                4  27.32          5.7   
+3      36.0             0              0                1  23.45          5.0   
+4      76.0             1              1                1  20.14          4.8   
+...     ...           ...            ...              ...    ...          ...   
+19995  31.7             0              0                4  34.01          5.8   
+19996   1.9             0              0                0  23.86          7.3   
+19997  39.5             0              0                3  24.64          5.9   
+19998   9.6             0              0                4  31.06          6.4   
+19999  32.2             0              0                0  24.21          5.5   
+
+       blood_glucose_level  diabetes  gender_Female  gender_Male  gender_Other  
+0                      140         0              1            0             0  
+1                       80         0              1            0             0  
+2                      158         0              0            1             0  
+3                      155         0              1            0             0  
+4                      155         0              0            1             0  
+...                    ...       ...            ...          ...           ...  
+19995                  213         1              1            0             0  
+19996                  157         0              1            0             0  
+19997                   91         0              0            1             0  
+19998                  176         0              1            0             0  
+19999                   97         0              0            1             0  
+
+[120000 rows x 11 columns]>
 ```
 
 All distributions are based on the original dataset (100,000 records). The `np.clip()` function ensures generated values stay within the observed min/max ranges. Weights for categorical variables reflect the actual proportions in the original data. Setting random seeds (`Faker.seed()`, `np.random.seed()`, `random.seed()`) ensures reproducibility.
