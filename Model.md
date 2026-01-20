@@ -44,20 +44,31 @@ The model was trained on the data from the dataset original dataset and outlier 
 
 Testing the models on the data it is found:
 
-![metrics](uploads/787ab8a5f619e3ab5b6c68d834511d47/metrics.png)
+![metrics](uploads/599a028972fe06ceb73484dc370b04e6/metrics.png){width=900 height=321}
 
 The dataset 0 is the original dataset and the dataset 1 is the outlier removed dataset.
+The dataset 2 is the only fake rows dataset and 3 is the augmented dataset concatenating the original dataset (dataset 0) and fake dataset (dataset 2) together.
 
 ```python
 Training Dataset 0
 
-Linear Regressor - MAE: 0.153, MSE: 0.050, R²: 0.345
-Random Forest - Acc: 0.970, Prec: 0.940, Rec: 0.690, F1: 0.796
+Linear Regressor - MAE: 0.154, MSE: 0.050, R²: 0.338
+Random Forest - Acc: 0.969, Prec: 0.942, Rec: 0.673, F1: 0.785
 
 Training Dataset 1
 
-Linear Regressor - MAE: 0.107, MSE: 0.039, R²: 0.168
-Random Forest - Acc: 0.972, Prec: 0.897, Rec: 0.496, F1: 0.639
+Linear Regressor - MAE: 0.107, MSE: 0.039, R²: 0.160
+Random Forest - Acc: 0.973, Prec: 0.884, Rec: 0.498, F1: 0.637
+
+Training Dataset 2
+
+Linear Regressor - MAE: 0.161, MSE: 0.079, R²: 0.000
+Random Forest - Acc: 0.913, Prec: 0.000, Rec: 0.000, F1: 0.000
+
+Training Dataset 3
+
+Linear Regressor - MAE: 0.155, MSE: 0.058, R²: 0.255
+Random Forest - Acc: 0.960, Prec: 0.949, Rec: 0.561, F1: 0.705
 ```
 
 # Discussion
