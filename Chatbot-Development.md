@@ -92,7 +92,7 @@ Topic: Greeting
 
     Bot Answer:
 
-        "Hello. I am ready to help you assess your health risks. You can ask me about the data or your specific symptoms."
+        "Hello! I am ready to help you assess your health risks. What's on your mind?"
 
 Topic: Identity
 
@@ -109,6 +109,30 @@ Topic: Capability
     Bot Answer:
 
         "I can verify facts about the medical dataset I was trained on, or answer specific concerns about risk factors like age, sugar intake, and genetics."
+
+Topic: Creator
+
+    Questions: "who created you", "who is your creator"
+
+    Bot Answer:
+
+        "I was developed by a student in the AI Assistant project course to demonstrate voice-enabled health screening."
+
+Topic: Gratitude
+
+    Questions: "thanks", "thank you"
+
+    Bot Answer:
+
+        "You're very welcome!"
+
+Topic: Farewell
+
+    Questions: "goodbye", "bye"
+
+    Bot Answer:
+
+        "Goodbye! Take care of your health."
 
 #### Dataset Information
 
@@ -128,7 +152,7 @@ Topic: Age Stats
 
     Bot Answer:
 
-        "The average age of patients is 41.4 years old."
+        "The average age of patients in the dataset is 41.4 years old."
 
 Topic: Diabetes Count
 
@@ -150,21 +174,31 @@ Topic: Clinical Stats (Glucose, Heart, etc.)
 
     Questions: "average glucose", "blood sugar levels"
 
+    Bot Answer:
+
         "The average blood glucose level is 134.6."
 
     Questions: "high blood pressure"
+
+    Bot Answer:
 
         "About 6.6% of the patients have hypertension."
 
     Questions: "heart disease stats"
 
+    Bot Answer:
+
         "About 3.6% of the patients have heart disease."
 
     Questions: "hemoglobin level"
 
+    Bot Answer:
+
         "The average HbA1c level is 5.46."
 
     Questions: "smoking history"
+
+    Bot Answer:
 
         "The dataset records smoking history, categories include 'never', 'current', and 'No Info'."
 
@@ -186,7 +220,7 @@ Topic: Genetics
 
     Bot Answer:
 
-        "Family history is a strong predictor. If your parents have diabetes, your risk is higher, but lifestyle changes can still protect you."
+        "Family history is a strong predictor. If your parents have diabetes, your risk is higher."
 
 Topic: Symptoms
 
@@ -194,7 +228,7 @@ Topic: Symptoms
 
     Bot Answer:
 
-        "Common symptoms include excessive thirst, frequent urination, and feeling very tired. If you feel this way, please see a doctor."
+        "Common symptoms include excessive thirst, frequent urination, and feeling very tired."
 
 #### Robert's Questions (The Retiree)
 
@@ -206,7 +240,7 @@ Topic: Age Risk
 
     Bot Answer:
 
-        "Risk increases as you get older, especially after age 45. However, maintaining a healthy weight helps at any age."
+        "Risk increases as you get older, especially after age 45."
 
 Topic: Diet
 
@@ -214,7 +248,7 @@ Topic: Diet
 
     Bot Answer:
 
-        "A balanced diet rich in fiber, vegetables, and whole grains is recommended. Avoid processed foods and sugary drinks."
+        "A balanced diet rich in fiber, vegetables, and whole grains is recommended."
 
 Topic: Prevention
 
@@ -222,4 +256,4 @@ Topic: Prevention
 
     Bot Answer:
 
-        "Yes! Studies show that modest weight loss and regular physical activity can prevent or delay Type 2 diabetes."
+        "Yes! Modest weight loss and regular physical activity can prevent or delay Type 2 diabetes."
