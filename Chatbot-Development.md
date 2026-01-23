@@ -2,6 +2,19 @@
 
 Here we describe the implementation and development of the chat bot, the personas of the users, it's use cases, and the right-fit question.
 
+
+**Features**:
+
+- Speech-to-Text: Uses  speech_recognition  (Google API) to transcribe user queries.
+
+- Text-to-Speech: Uses  pyttsx3  to provide spoken responses.
+
+- Topic Classification: Uses the  voice_assistant_model  to understand user intent
+
+- Knowledge Base: A comprehensive dictionary of pre-defined medical facts and statistics (e.g., average BMI, diabetes prevalence) used to answer user questions.
+
+- Persona: The system acts as a "Diagnostic Interviewer" to educate users on risk factors before they take the full diagnostic test.
+
 ## System Personas
 
 The system persona is the personality of the chat-bot. The interaction with the chat-bot and the application is calibrated to it.
@@ -85,14 +98,6 @@ This section maps the specific questions we trained the model to understand (fro
 #### General Interactions
 
 Basic conversation flow to establish who the bot is.
-
-Topic: Greeting
-
-    Questions: "hello", "hi", "good morning", "hey"
-
-    Bot Answer:
-
-        "Hello! I am ready to help you assess your health risks. What's on your mind?"
 
 Topic: Identity
 
