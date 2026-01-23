@@ -160,7 +160,7 @@ Topic: Diabetes Count
 
     Bot Answer:
 
-        "About 5% of the people in this list have diabetes."
+        "About 5% of the people in this Dataset have diabetes."
 
 Topic: BMI
 
