@@ -7,17 +7,17 @@ The project demonstrates the end-to-end development of an AI assistant, from dat
 # Content
 Following the development process for the app, this wiki contains the following pages:
 
-- [Data Preprocessing](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Home/Data)
+- [Data Preprocessing](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Data)
 
-   - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
+   - [Outliers](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Data/Outliers)
    
-   - [Fake Data](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Fake-Data)
+   - [Fake Data](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Data/Fake-Data)
 
 
-- [Data Transformation](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Transformation)
+- [Data Transformation](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Transformation)
 
-- [Data Storage](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data-Storage)
+- [Data Storage](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Data-Storage)
 
-- [Machine Learning Models](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Model)
+- [Machine Learning Models](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Model)
 
-- [Chatbot Development](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Chatbot-Development)
+- [Chatbot Development](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Chatbot-Development)
