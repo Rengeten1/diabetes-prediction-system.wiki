@@ -7,7 +7,7 @@ The project demonstrates the end-to-end development of an AI assistant, from dat
 # Content
 Following the development process for the app, this wiki contains the following pages:
 
-- [Data Preprocessing](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data)
+- [Data Preprocessing](https://github.com/Rengeten1/diabetes-prediction-system/wiki/Home/Data)
 
    - [Outliers](https://mygit.th-deg.de/rk17196/ai-assistant-project-rownak-deb-kabya/-/wikis/Data/Outliers)
    
